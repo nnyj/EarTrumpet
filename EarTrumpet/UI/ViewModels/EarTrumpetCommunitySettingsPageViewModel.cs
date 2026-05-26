@@ -8,6 +8,12 @@
             get => _settings.UseLogarithmicVolume;
             set => _settings.UseLogarithmicVolume = value;
         }
+
+        public bool ChangeCommDevice
+        {
+            get => _settings.ChangeCommDevice;
+            set => _settings.ChangeCommDevice = value;
+        }
         
         public EarTrumpetCommunitySettingsPageViewModel(AppSettings settings) : base(null)
         {

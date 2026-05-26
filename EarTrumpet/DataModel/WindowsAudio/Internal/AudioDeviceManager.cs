@@ -1,4 +1,5 @@
 ﻿using EarTrumpet.DataModel.Audio;
+using EarTrumpet.DataModel.Storage;
 using EarTrumpet.Diagnosis;
 using EarTrumpet.Extensions;
 using EarTrumpet.Interop;
@@ -28,6 +29,10 @@ namespace EarTrumpet.DataModel.WindowsAudio.Internal
                 if (value != _default)
                 {
                     SetDefaultDevice(value, ERole.eMultimedia);
+                    if (StorageFactory.GetSettings().Get(AppSettings.ChangeCommDeviceSettingName, false))
+                    {
+                        SetDefaultDevice(value, ERole.eCommunications);
+                    }
                     DefaultChanged?.Invoke(this, Default);
                 }
             }

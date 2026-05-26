@@ -720,6 +720,24 @@ namespace EarTrumpet.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Hidden apps.
+        /// </summary>
+        public static string HiddenAppsSettingsPageText {
+            get {
+                return ResourceManager.GetString("HiddenAppsSettingsPageText", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Hide app.
+        /// </summary>
+        public static string HideAppButtonAccessibleText {
+            get {
+                return ResourceManager.GetString("HideAppButtonAccessibleText", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to Home.
         /// </summary>
         public static string HomeButtonText {
@@ -1439,6 +1457,15 @@ namespace EarTrumpet.Properties {
             }
         }
         
+        /// <summary>
+        ///   Looks up a localized string similar to Also set default communication device when changing default device.
+        /// </summary>
+        public static string SettingsChangeCommunicationDevice {
+            get {
+                return ResourceManager.GetString("SettingsChangeCommunicationDevice", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to Use logarithmic volume scale.
         /// </summary>

@@ -1,5 +1,4 @@
 ﻿using EarTrumpet.DataModel.Audio;
-using EarTrumpet.Extensions;
 using System;
 using System.Collections.ObjectModel;
 using System.Windows;
@@ -55,8 +54,8 @@ namespace EarTrumpet.UI.ViewModels
         public string PersistedOutputDevice => throw new NotImplementedException();
         public int ProcessId => throw new NotImplementedException();
         public IDeviceViewModel Parent => throw new NotImplementedException();
-
         public ICommand Remove { get; set; }
+        public bool IsHidden { get; set; }
 
         public SettingsAppItemViewModel(IAudioDeviceSession session)
         {

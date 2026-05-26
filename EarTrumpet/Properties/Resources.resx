@@ -665,4 +665,13 @@ Open [https://eartrumpet.app/jmp/fixfonts] now?</value>
   <data name="SettingsUseLogarithmicVolume" xml:space="preserve">
     <value>Use logarithmic volume scale</value>
   </data>
+  <data name="SettingsChangeCommunicationDevice" xml:space="preserve">
+    <value>Also set default communication device when changing default device</value>
+  </data>
+  <data name="HiddenAppsSettingsPageText" xml:space="preserve">
+    <value>Hidden apps</value>
+  </data>
+  <data name="HideAppButtonAccessibleText" xml:space="preserve">
+    <value>Hide app</value>
+  </data>
 </root>
